@@ -1,0 +1,4 @@
+node_modules/
+.tmp-pydeps/
+tmp-smoke-references/
+npm-debug.log*

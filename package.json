@@ -1,0 +1,22 @@
+{
+  "name": "max-api-skill",
+  "version": "1.0.0",
+  "description": "Codex skill builder for MAX messenger bots, mini apps, and platform API integrations.",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node skills/max-messenger/scripts/scrape-max-docs.mjs",
+    "scrape:pinchtab": "node skills/max-messenger/scripts/scrape-max-docs.mjs --renderer pinchtab",
+    "validate:skill": "node skills/max-messenger/scripts/run-skill-validator.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "pinchtab": "^0.13.2",
+    "slugify": "^1.6.9",
+    "turndown": "^7.2.4"
+  }
+}

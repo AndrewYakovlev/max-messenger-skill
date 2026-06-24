@@ -1,0 +1,4 @@
+interface:
+  display_name: "MAX Messenger"
+  short_description: "Build bots and mini apps for MAX"
+  default_prompt: "Use $max-messenger to design and implement a MAX bot or mini app integration."

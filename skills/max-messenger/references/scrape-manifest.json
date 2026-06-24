@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-06-24T12:21:52.784Z",
+  "renderer": "http",
+  "sources": {
+    "devMax": {
+      "roots": [
+        "https://dev.max.ru/docs",
+        "https://dev.max.ru/docs-api"
+      ],
+      "pageCount": 59,
+      "platformDocsPageCount": 21,
+      "apiPageCount": 38
+    },
+    "js": {
+      "repository": "https://github.com/max-messenger/max-bot-api-client-ts",
+      "defaultBranch": "main",
+      "commitSha": "0360da41c35175a7e29e68bf69f47d82dffbbdea",
+      "includedFileCount": 54
+    },
+    "go": {
+      "repository": "https://github.com/max-messenger/max-bot-api-client-go",
+      "defaultBranch": "v2",
+      "commitSha": "5216493c48335555802664a1813d067a5d3845b3",
+      "includedFileCount": 33
+    }
+  },
+  "outputs": {
+    "max-platform-docs.md": {
+      "pages": 21
+    },
+    "max-api-reference.md": {
+      "pages": 38
+    },
+    "max-js-client.md": {
+      "files": 54
+    },
+    "max-go-client.md": {
+      "files": 33
+    }
+  }
+}
